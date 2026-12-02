@@ -1,0 +1,9 @@
+# Configuration locale contenant les mots de passe
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Sauvegardes de base produites pendant le parcours
+*.sql.gz
+sauvegardes/
